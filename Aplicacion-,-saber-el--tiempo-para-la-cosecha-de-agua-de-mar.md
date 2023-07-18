@@ -21,11 +21,11 @@ def mostrar_respuesta(clima):                    Mostrar el clima
         descripcion["text"] = desc
     except:
         ciudad["text"] = "Error"
-Openweathermap:es un servicio en linea que proporciona datos y pronosticos meteorologicos.        
+La pagina del clima es un servicio en linea que proporciona datos y pronosticos meteorologicos.        
 def clima_JSON(ciudad):                        Realizar un Json
     try:
         API_Key = "deben loguearse en la pagina, obetner el api key"                 Obtener API_Key
-        URL = "https://api.openweathermap.org/data/2.5/weather"      Loguearse en la pagina
+        URL = "https://......"      Loguearse en la pagina , para obtener la ruta
         parametros = {"APPID": API_Key, "q": ciudad, "units": "metric","lang":"es"}
         response = requests.get(URL, params = parametros)            respuesta desde el servidor
         clima=response.json()
